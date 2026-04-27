@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "city": "Santiago",
+    "headline": "Parques de Santiago Celebran la Llegada del Otono",
+    "summary": "Los principales parques de la capital abren sus puertas con actividades familiares y recorridos guiados para disfrutar de los colores del otono.",
+    "category": "Comunidad",
+    "date": "2026-04-25"
+  },
+  {
+    "id": 2,
+    "city": "Buenos Aires",
+    "headline": "Festival de Tango Gratuito en San Telmo",
+    "summary": "Milongas al aire libre regresan al corazon de San Telmo celebrando la tradicion porteña con clases y shows en vivo.",
+    "category": "Cultura",
+    "date": "2026-04-24"
+  },
+  {
+    "id": 3,
+    "city": "Lima",
+    "headline": "Iniciativa Gastronomica Une a Comunidades",
+    "summary": "Chefs locales lanzan programa de cocinas comunitarias llevando la tradicion culinaria peruana a barrios vulnerables.",
+    "category": "Sociedad",
+    "date": "2026-04-25"
+  },
+  {
+    "id": 4,
+    "city": "Bogota",
+    "headline": "Ciclovias Dominicales se Expanden a Nuevas Zonas",
+    "summary": "La red de ciclovias se amplía conectando mas barrios y promoviendo la movilidad sostenible en la capital colombiana.",
+    "category": "Movilidad",
+    "date": "2026-04-23"
+  },
+  {
+    "id": 5,
+    "city": "Mexico City",
+    "headline": "Murales Comunitarios Transforman Colonias",
+    "summary": "Artistas locales y vecinos colaboran en la creacion de murales que cuentan historias de las comunidades.",
+    "category": "Arte",
+    "date": "2026-04-24"
+  },
+  {
+    "id": 6,
+    "city": "Madrid",
+    "headline": "Huertos Urbanos Florecen en la Capital",
+    "summary": "Mas de 50 nuevos huertos comunitarios abren en Madrid, acercando la agricultura sostenible a los barrios.",
+    "category": "Medio Ambiente",
+    "date": "2026-04-25"
+  },
+  {
+    "id": 7,
+    "city": "Barcelona",
+    "headline": "Bibliotecas al Aire Libre en las Playas",
+    "summary": "Puntos de lectura gratuitos se instalan en las playas barcelonesas promoviendo la cultura y la desconexion digital.",
+    "category": "Cultura",
+    "date": "2026-04-22"
+  },
+  {
+    "id": 8,
+    "city": "Miami",
+    "headline": "Comunidad Latina Organiza Festival de Bienestar",
+    "summary": "Un fin de semana dedicado a la salud mental y el bienestar reune a familias con yoga, meditacion y talleres gratuitos.",
+    "category": "Bienestar",
+    "date": "2026-04-25"
+  }
+]
